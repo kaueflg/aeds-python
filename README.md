@@ -7,12 +7,7 @@ Repositório acadêmico com atividades e projetos das 4 unidades do módulo de L
 ## Índice
 
 - [Sobre](#sobre)  
-- [Estrutura do Repositório](#estrutura-do-repositório)  
-- [Como usar](#como-usar)  
-- [Pré-requisitos](#pré-requisitos)  
-- [Contribuindo](#contribuindo)  
-- [Licença](#licença)  
-- [Contato](#contato)
+- [Estrutura do Repositório](#estrutura-do-repositório) 
 
 ---
 
